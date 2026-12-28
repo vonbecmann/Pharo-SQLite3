@@ -309,7 +309,7 @@ SQLite3Constants class >> initResultCodes [
 	SQLITE_DONE := 101 			"sqlite3_step() has finished executing"
 ]
 
-{ #category : #initialization }
+{ #category : #'class initialization' }
 SQLite3Constants class >> initialize [
 	self
 		initConstants;

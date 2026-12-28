@@ -83,7 +83,7 @@ SQLite3Library class >> initializeTypeMap [
 	)
 ]
 
-{ #category : #factory }
+{ #category : #'class initialization' }
 SQLite3Library class >> reset [
 	uniqueInstance := nil
 ]
